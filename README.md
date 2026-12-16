@@ -1,6 +1,5 @@
 # Olá! Eu sou João Marvão Veras 👋
 
-<img align="right" width="150" src="https://github.com/joaomarvaoveras.png" alt="Foto de perfil João Marvão Veras">
 
 ### 💻 Desenvolvedor Front-end em formação | Bacharel em Design | Licenciado em Artes Visuais
 
