@@ -2,7 +2,7 @@
 
 <img align="right" width="150" src="https://github.com/joaomarvaoveras.png" alt="Foto de perfil João Marvão Veras">
 
-### 💻 Desenvolvedor Front-end em formação | Bacharel em Design | Licenciatura em Artes Visuais
+### 💻 Desenvolvedor Front-end em formação | Bacharel em Design | Licenciado em Artes Visuais
 
 Sou formado em Design e estou construindo minha trajetória no universo da tecnologia e programação.
 
