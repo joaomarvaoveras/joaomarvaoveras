@@ -23,8 +23,8 @@ Gosto de aprender, experimentar e desenvolver projetos que unem estética, funci
 
 ## 👨‍💻 Sobre mim
 
-- 🎓 Bacharel em Design.
-- 💡 Interessado em tecnologia, inovação e desenvolvimento web.
+- 🎓 Bacharel em Design, licenciado em Artes visuais 
+- 💡 Ensu em tecnologia, inovação e desenvolvimento web.
 - 🌐 Focado em desenvolvimento Front-end.
 - 🎨 Experiência acadêmica em design e comunicação visual.
 - 🚗 Apaixonado por carros, aeronaves, viagens e universo.
