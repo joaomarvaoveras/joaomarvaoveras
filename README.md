@@ -2,7 +2,7 @@
 
 <img align="right" width="150" src="https://github.com/joaomarvaoveras.png" alt="Foto de perfil João Marvão Veras">
 
-### 💻 Desenvolvedor Front-end em formação | Bacharel em Design
+### 💻 Desenvolvedor Front-end em formação | Bacharel em Design | Licenciatura em Artes Visuais
 
 Sou formado em Design e estou construindo minha trajetória no universo da tecnologia e programação.
 
@@ -72,15 +72,15 @@ Repositório de desenvolvimento e experimentação de novos projetos.
 <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
 </a>
 
+<a href="https://www.instagram.com/joaomarvaoveras/" target="_blank">
+<img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
+</a>
+
 </div>
 
 ---
 
 <div align="center">
-
-### ✨ Transformando criatividade em código!
-
-*Design + Tecnologia + Criatividade*
 
 Obrigado pela visita! 🚀
 
