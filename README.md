@@ -1,4 +1,4 @@
-# Olá! Eu sou João Marvão Veras 👋
+# Olá! Eu sou João Marvão Veras
 
 
 ### 💻 Desenvolvedor Front-end em formação | Bacharel em Design | Licenciado em Artes Visuais
