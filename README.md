@@ -33,28 +33,35 @@ Gosto de aprender, experimentar e desenvolver projetos que unem estética, funci
 
 ---
 
-## 📂 Projetos em destaque
+📂 Projetos em destaque
 
-### 🌐 Portfólio Pessoal
+🌐 Portfólio Pessoal
+
 Meu espaço digital para apresentar minha identidade profissional, projetos e evolução como desenvolvedor.
 
-🔗 [Visualizar repositório](https://github.com/joaomarvaoveras/portfolio_joao_marvao)
+<a href="https://github.com/joaomarvaoveras/portfolio_joao_marvao"> <img src="https://img.shields.io/badge/🔗_VER_PROJETO-2563EB?style=for-the-badge&logo=github&logoColor=white" /> </a>
 
-### 📝 Formulário de Inscrição – Programa Trilhas
+📝 Formulário de Inscrição – Programa Trilhas
+
 Projeto desenvolvido com HTML, CSS e JavaScript, explorando a criação de formulários e interatividade.
 
-🔗 [Visualizar repositório](https://github.com/joaomarvaoveras/Desafio-formulario-trilhas)
+<a href="https://github.com/joaomarvaoveras/Desafio-formulario-trilhas">
+<img src="https://img.shields.io/badge/🔗_VER_PROJETO-2563EB?style=for-the-badge&logo=github&logoColor=white" />
+</a>
 
-### 💻 Projeto Novo
+💻 Projeto Novo
+
 Repositório de desenvolvimento e experimentação de novos projetos.
 
-🔗 [Visualizar repositório](https://github.com/joaomarvaoveras/projeto-novo1)
+<a href="https://github.com/joaomarvaoveras/projeto-novo1">
+<img src="https://img.shields.io/badge/🔗_VER_PROJETO-2563EB?style=for-the-badge&logo=github&logoColor=white" />
+</a>
 
 ---
 
 ## 📊 GitHub Stats
 
-<div align="center">
+<div align="left">
 
 <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=joaomarvaoveras&layout=compact&theme=tokyonight&hide_border=true"/>
 
